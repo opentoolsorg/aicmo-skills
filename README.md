@@ -122,7 +122,7 @@ Open an issue for a missing skill or a workflow that produced a weak artifact. A
 3. the artifact the skill should produce
 4. the failure mode current agents or prompt packs hit
 
-See [docs/SKILL_AUTHORING.md](docs/SKILL_AUTHORING.md) before adding a skill.
+See [docs/SKILL_AUTHORING.md](docs/SKILL_AUTHORING.md) before adding a skill. Launch and distribution copy lives in [docs/GTM_LAUNCH.md](docs/GTM_LAUNCH.md).
 
 ## License
 
