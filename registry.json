@@ -1,6 +1,5 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T19:09:06Z",
   "skillCount": 13,
   "categories": [
     "conversion",
@@ -29,7 +28,7 @@
       "source": {
         "repo": "opentoolsorg/aicmo-skills",
         "path": "skills/conversion/competitor-ad-teardown/SKILL.md",
-        "rawUrl": "https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/skills/conversion/competitor-ad-teardown/SKILL.md",
+        "rawUrl": "https://cdn.jsdelivr.net/gh/opentoolsorg/aicmo-skills@main/skills/conversion/competitor-ad-teardown/SKILL.md",
         "githubUrl": "https://github.com/opentoolsorg/aicmo-skills/blob/main/skills/conversion/competitor-ad-teardown/SKILL.md"
       }
     },
@@ -53,7 +52,7 @@
       "source": {
         "repo": "opentoolsorg/aicmo-skills",
         "path": "skills/conversion/pricing-page-improvement/SKILL.md",
-        "rawUrl": "https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/skills/conversion/pricing-page-improvement/SKILL.md",
+        "rawUrl": "https://cdn.jsdelivr.net/gh/opentoolsorg/aicmo-skills@main/skills/conversion/pricing-page-improvement/SKILL.md",
         "githubUrl": "https://github.com/opentoolsorg/aicmo-skills/blob/main/skills/conversion/pricing-page-improvement/SKILL.md"
       }
     },
@@ -77,7 +76,7 @@
       "source": {
         "repo": "opentoolsorg/aicmo-skills",
         "path": "skills/conversion/proof-case-study-builder/SKILL.md",
-        "rawUrl": "https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/skills/conversion/proof-case-study-builder/SKILL.md",
+        "rawUrl": "https://cdn.jsdelivr.net/gh/opentoolsorg/aicmo-skills@main/skills/conversion/proof-case-study-builder/SKILL.md",
         "githubUrl": "https://github.com/opentoolsorg/aicmo-skills/blob/main/skills/conversion/proof-case-study-builder/SKILL.md"
       }
     },
@@ -101,7 +100,7 @@
       "source": {
         "repo": "opentoolsorg/aicmo-skills",
         "path": "skills/distribution/cold-outreach-personalization/SKILL.md",
-        "rawUrl": "https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/skills/distribution/cold-outreach-personalization/SKILL.md",
+        "rawUrl": "https://cdn.jsdelivr.net/gh/opentoolsorg/aicmo-skills@main/skills/distribution/cold-outreach-personalization/SKILL.md",
         "githubUrl": "https://github.com/opentoolsorg/aicmo-skills/blob/main/skills/distribution/cold-outreach-personalization/SKILL.md"
       }
     },
@@ -125,7 +124,7 @@
       "source": {
         "repo": "opentoolsorg/aicmo-skills",
         "path": "skills/distribution/founder-content-engine/SKILL.md",
-        "rawUrl": "https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/skills/distribution/founder-content-engine/SKILL.md",
+        "rawUrl": "https://cdn.jsdelivr.net/gh/opentoolsorg/aicmo-skills@main/skills/distribution/founder-content-engine/SKILL.md",
         "githubUrl": "https://github.com/opentoolsorg/aicmo-skills/blob/main/skills/distribution/founder-content-engine/SKILL.md"
       }
     },
@@ -149,7 +148,7 @@
       "source": {
         "repo": "opentoolsorg/aicmo-skills",
         "path": "skills/distribution/reddit-distribution/SKILL.md",
-        "rawUrl": "https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/skills/distribution/reddit-distribution/SKILL.md",
+        "rawUrl": "https://cdn.jsdelivr.net/gh/opentoolsorg/aicmo-skills@main/skills/distribution/reddit-distribution/SKILL.md",
         "githubUrl": "https://github.com/opentoolsorg/aicmo-skills/blob/main/skills/distribution/reddit-distribution/SKILL.md"
       }
     },
@@ -173,7 +172,7 @@
       "source": {
         "repo": "opentoolsorg/aicmo-skills",
         "path": "skills/distribution/seo-geo-citation-plan/SKILL.md",
-        "rawUrl": "https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/skills/distribution/seo-geo-citation-plan/SKILL.md",
+        "rawUrl": "https://cdn.jsdelivr.net/gh/opentoolsorg/aicmo-skills@main/skills/distribution/seo-geo-citation-plan/SKILL.md",
         "githubUrl": "https://github.com/opentoolsorg/aicmo-skills/blob/main/skills/distribution/seo-geo-citation-plan/SKILL.md"
       }
     },
@@ -197,7 +196,7 @@
       "source": {
         "repo": "opentoolsorg/aicmo-skills",
         "path": "skills/foundation/aicmo-gtm-context/SKILL.md",
-        "rawUrl": "https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/skills/foundation/aicmo-gtm-context/SKILL.md",
+        "rawUrl": "https://cdn.jsdelivr.net/gh/opentoolsorg/aicmo-skills@main/skills/foundation/aicmo-gtm-context/SKILL.md",
         "githubUrl": "https://github.com/opentoolsorg/aicmo-skills/blob/main/skills/foundation/aicmo-gtm-context/SKILL.md"
       }
     },
@@ -221,7 +220,7 @@
       "source": {
         "repo": "opentoolsorg/aicmo-skills",
         "path": "skills/foundation/icp-message-mining/SKILL.md",
-        "rawUrl": "https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/skills/foundation/icp-message-mining/SKILL.md",
+        "rawUrl": "https://cdn.jsdelivr.net/gh/opentoolsorg/aicmo-skills@main/skills/foundation/icp-message-mining/SKILL.md",
         "githubUrl": "https://github.com/opentoolsorg/aicmo-skills/blob/main/skills/foundation/icp-message-mining/SKILL.md"
       }
     },
@@ -245,7 +244,7 @@
       "source": {
         "repo": "opentoolsorg/aicmo-skills",
         "path": "skills/foundation/positioning-sprint/SKILL.md",
-        "rawUrl": "https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/skills/foundation/positioning-sprint/SKILL.md",
+        "rawUrl": "https://cdn.jsdelivr.net/gh/opentoolsorg/aicmo-skills@main/skills/foundation/positioning-sprint/SKILL.md",
         "githubUrl": "https://github.com/opentoolsorg/aicmo-skills/blob/main/skills/foundation/positioning-sprint/SKILL.md"
       }
     },
@@ -269,7 +268,7 @@
       "source": {
         "repo": "opentoolsorg/aicmo-skills",
         "path": "skills/launch/community-launch/SKILL.md",
-        "rawUrl": "https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/skills/launch/community-launch/SKILL.md",
+        "rawUrl": "https://cdn.jsdelivr.net/gh/opentoolsorg/aicmo-skills@main/skills/launch/community-launch/SKILL.md",
         "githubUrl": "https://github.com/opentoolsorg/aicmo-skills/blob/main/skills/launch/community-launch/SKILL.md"
       }
     },
@@ -293,7 +292,7 @@
       "source": {
         "repo": "opentoolsorg/aicmo-skills",
         "path": "skills/launch/launch-email-sequence/SKILL.md",
-        "rawUrl": "https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/skills/launch/launch-email-sequence/SKILL.md",
+        "rawUrl": "https://cdn.jsdelivr.net/gh/opentoolsorg/aicmo-skills@main/skills/launch/launch-email-sequence/SKILL.md",
         "githubUrl": "https://github.com/opentoolsorg/aicmo-skills/blob/main/skills/launch/launch-email-sequence/SKILL.md"
       }
     },
@@ -317,7 +316,7 @@
       "source": {
         "repo": "opentoolsorg/aicmo-skills",
         "path": "skills/launch/product-hunt-launch/SKILL.md",
-        "rawUrl": "https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/skills/launch/product-hunt-launch/SKILL.md",
+        "rawUrl": "https://cdn.jsdelivr.net/gh/opentoolsorg/aicmo-skills@main/skills/launch/product-hunt-launch/SKILL.md",
         "githubUrl": "https://github.com/opentoolsorg/aicmo-skills/blob/main/skills/launch/product-hunt-launch/SKILL.md"
       }
     }

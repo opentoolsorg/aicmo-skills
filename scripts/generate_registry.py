@@ -4,7 +4,6 @@ from __future__ import annotations
 import csv
 import hashlib
 import json
-from datetime import datetime, timezone
 from pathlib import Path
 
 from skill_lib import ROOT, skill_files, skill_record, validate_skill
@@ -26,7 +25,6 @@ def main() -> int:
             print(error)
         return 1
 
-    generated_at = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
     skills = []
     for record in records:
         meta = record["meta"]
@@ -43,14 +41,13 @@ def main() -> int:
             "source": {
                 "repo": "opentoolsorg/aicmo-skills",
                 "path": f"{record['path']}/SKILL.md",
-                "rawUrl": f"https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/{record['path']}/SKILL.md",
+                "rawUrl": f"https://cdn.jsdelivr.net/gh/opentoolsorg/aicmo-skills@main/{record['path']}/SKILL.md",
                 "githubUrl": f"https://github.com/opentoolsorg/aicmo-skills/blob/main/{record['path']}/SKILL.md",
             },
         })
 
     registry = {
         "version": 1,
-        "generatedAt": generated_at,
         "skillCount": len(skills),
         "categories": sorted({s["category"] for s in skills}),
         "skills": skills,
@@ -72,7 +69,6 @@ def main() -> int:
     unique = {entry["path"]: entry for entry in lock_entries}
     lock = {
         "version": 1,
-        "generatedAt": generated_at,
         "algorithm": "sha256",
         "files": [unique[key] for key in sorted(unique)],
     }
