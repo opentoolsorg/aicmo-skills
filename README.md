@@ -27,7 +27,10 @@ gh skill install opentoolsorg/aicmo-skills foundation/positioning-sprint --agent
 Run a skill with AICMOHQ product context and approval-first execution:
 
 ```bash
-aicmo skills run positioning-sprint   --input product="Your product"   --input audience="Your best customer"   --input outcome="The measurable outcome you create"
+aicmo skills run positioning-sprint \
+  --input product="Your product" \
+  --input audience="Your best customer" \
+  --input outcome="The measurable outcome you create"
 ```
 
 The raw skills are free. AICMOHQ adds memory, execution, durable artifacts, scheduling, measurement, and publishing approval.
@@ -38,7 +41,22 @@ Most GTM prompt packs stop at text generation. These skills are operating proced
 
 Use them when you need an agent to do more than write copy: build a positioning brief, plan a launch, mine customer language, design a Reddit motion, turn proof into sales assets, or improve a pricing page.
 
+## Tactical playbook
+
+Short tactical posts live under `playbook/`. They are the human-sized execution notes that pair with the skills:
+
+| Play | Related skill |
+| --- | --- |
+| [Write one promise before ten headlines](playbook/write-one-promise-before-headlines/README.md) | `positioning-sprint` |
+| [Turn one customer quote into five proof assets](playbook/customer-quote-to-proof-assets/README.md) | `proof-case-study-builder` |
+| [Use a three-post Reddit warmup before launching](playbook/reddit-warmup-before-launch/README.md) | `reddit-distribution` |
+| [Make launch emails feel personal](playbook/personal-launch-emails/README.md) | `launch-email-sequence` |
+| [Structure comparison pages for AI search citations](playbook/comparison-pages-for-ai-search/README.md) | `seo-geo-citation-plan` |
+| [Convert a feature list into outcome-led copy](playbook/features-to-outcome-copy/README.md) | `positioning-sprint` |
+
 ## Skill index
+
+The launch set is 12 execution skills plus `aicmo-gtm-context`, a reusable context pack that makes the other runs more evidence-aware.
 
 ### Foundation
 

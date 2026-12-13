@@ -1,8 +1,36 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T18:52:09Z",
+  "generatedAt": "2026-12-13T19:09:06Z",
   "algorithm": "sha256",
   "files": [
+    {
+      "path": "skills/conversion/competitor-ad-teardown/SKILL.md",
+      "sha256": "34422af9c380d8112527d5eeb5de8f04b2e51e682f60de2d0b2f87032050f8d0"
+    },
+    {
+      "path": "skills/conversion/pricing-page-improvement/SKILL.md",
+      "sha256": "b998f550dc8dcbb3e613fd005d8389bb6b9c7def96b6cf76cce7fcdac418f378"
+    },
+    {
+      "path": "skills/conversion/proof-case-study-builder/SKILL.md",
+      "sha256": "f3c275be90cb0de8dd4365a964fd9f998f279aec548632736e933c60bdeb305a"
+    },
+    {
+      "path": "skills/distribution/cold-outreach-personalization/SKILL.md",
+      "sha256": "52d61fcc50428e504a22d580bc7aff7d919dc4e026723066c15bb00846272377"
+    },
+    {
+      "path": "skills/distribution/founder-content-engine/SKILL.md",
+      "sha256": "ab7539c8f243d28111064d6dc8b0ad994a509e3c8c52a48f1f7e6587be8f2710"
+    },
+    {
+      "path": "skills/distribution/reddit-distribution/SKILL.md",
+      "sha256": "0d4c273e70e52172dc94fcb9fdb013504d6bb8efcbc5576a638857320c4c89c4"
+    },
+    {
+      "path": "skills/distribution/seo-geo-citation-plan/SKILL.md",
+      "sha256": "129fa325fcac5304a327c093add610981b82cee47f5a498c5040e0cd0afc892c"
+    },
     {
       "path": "skills/foundation/aicmo-gtm-context/SKILL.md",
       "sha256": "e022b1c1d581eb8fc05e561264f5844fd94689c324d7157bc0d5f96302d9f097"
@@ -14,6 +42,18 @@
     {
       "path": "skills/foundation/positioning-sprint/SKILL.md",
       "sha256": "14df6976bf952a542f12b45a5c4f53e50343ee6a8229d9750428ac9dadce7254"
+    },
+    {
+      "path": "skills/launch/community-launch/SKILL.md",
+      "sha256": "11e20722b292b282b9102eb4e2ffdc1fcfc97852f7c925b878cd24c137a2a224"
+    },
+    {
+      "path": "skills/launch/launch-email-sequence/SKILL.md",
+      "sha256": "42a72e26babd6886bb0fb7e27f2699f885d8faa5da679bcda21af06198401c82"
+    },
+    {
+      "path": "skills/launch/product-hunt-launch/SKILL.md",
+      "sha256": "a683606da6fc15c29a2825e8ef5c54e8408750ad2923fb3278d5b790439c7170"
     }
   ]
 }

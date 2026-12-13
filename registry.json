@@ -1,11 +1,182 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T18:52:09Z",
-  "skillCount": 3,
+  "generatedAt": "2026-12-13T19:09:06Z",
+  "skillCount": 13,
   "categories": [
-    "foundation"
+    "conversion",
+    "distribution",
+    "foundation",
+    "launch"
   ],
   "skills": [
+    {
+      "id": "competitor-ad-teardown",
+      "name": "competitor-ad-teardown",
+      "path": "skills/conversion/competitor-ad-teardown",
+      "category": "conversion",
+      "description": "Analyze competitor ads and messaging into evidence-backed angle, promise, proof, offer, objection, and creative-pattern insights without copying. Use when positioning, pricing, landing pages, or campaigns need market context.",
+      "license": "MIT",
+      "outputs": [
+        "competitor-ad-teardown",
+        "message-pattern-map",
+        "differentiation-opportunities"
+      ],
+      "related": [
+        "positioning-sprint",
+        "pricing-page-improvement",
+        "proof-case-study-builder"
+      ],
+      "source": {
+        "repo": "opentoolsorg/aicmo-skills",
+        "path": "skills/conversion/competitor-ad-teardown/SKILL.md",
+        "rawUrl": "https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/skills/conversion/competitor-ad-teardown/SKILL.md",
+        "githubUrl": "https://github.com/opentoolsorg/aicmo-skills/blob/main/skills/conversion/competitor-ad-teardown/SKILL.md"
+      }
+    },
+    {
+      "id": "pricing-page-improvement",
+      "name": "pricing-page-improvement",
+      "path": "skills/conversion/pricing-page-improvement",
+      "category": "conversion",
+      "description": "Diagnose pricing-page friction and produce a testable improvement plan across packaging, value metric, plan differentiation, proof, objections, comparison context, and conversion copy. Use when pricing is confusing or conversion evidence points to plan-selection friction.",
+      "license": "MIT",
+      "outputs": [
+        "pricing-friction-diagnosis",
+        "pricing-page-test-plan",
+        "objection-copy-map"
+      ],
+      "related": [
+        "proof-case-study-builder",
+        "positioning-sprint",
+        "competitor-ad-teardown"
+      ],
+      "source": {
+        "repo": "opentoolsorg/aicmo-skills",
+        "path": "skills/conversion/pricing-page-improvement/SKILL.md",
+        "rawUrl": "https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/skills/conversion/pricing-page-improvement/SKILL.md",
+        "githubUrl": "https://github.com/opentoolsorg/aicmo-skills/blob/main/skills/conversion/pricing-page-improvement/SKILL.md"
+      }
+    },
+    {
+      "id": "proof-case-study-builder",
+      "name": "proof-case-study-builder",
+      "path": "skills/conversion/proof-case-study-builder",
+      "category": "conversion",
+      "description": "Turn customer quotes, metrics, screenshots, sales notes, and before/after stories into permission-aware proof assets, objection mappings, and case-study drafts. Use when marketing claims need credible evidence instead of stronger adjectives.",
+      "license": "MIT",
+      "outputs": [
+        "proof-inventory",
+        "case-study-asset-pack",
+        "objection-proof-map"
+      ],
+      "related": [
+        "icp-message-mining",
+        "positioning-sprint",
+        "founder-content-engine"
+      ],
+      "source": {
+        "repo": "opentoolsorg/aicmo-skills",
+        "path": "skills/conversion/proof-case-study-builder/SKILL.md",
+        "rawUrl": "https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/skills/conversion/proof-case-study-builder/SKILL.md",
+        "githubUrl": "https://github.com/opentoolsorg/aicmo-skills/blob/main/skills/conversion/proof-case-study-builder/SKILL.md"
+      }
+    },
+    {
+      "id": "cold-outreach-personalization",
+      "name": "cold-outreach-personalization",
+      "path": "skills/distribution/cold-outreach-personalization",
+      "category": "distribution",
+      "description": "Create evidence-based cold outreach with segment hypotheses, trigger research, personalization depth tiers, proof-led messages, follow-up logic, and deliverability safeguards. Use when outbound needs relevance and measurable learning rather than volume spam.",
+      "license": "MIT",
+      "outputs": [
+        "outreach-segment-plan",
+        "personalization-matrix",
+        "message-followup-system"
+      ],
+      "related": [
+        "icp-message-mining",
+        "proof-case-study-builder",
+        "founder-content-engine"
+      ],
+      "source": {
+        "repo": "opentoolsorg/aicmo-skills",
+        "path": "skills/distribution/cold-outreach-personalization/SKILL.md",
+        "rawUrl": "https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/skills/distribution/cold-outreach-personalization/SKILL.md",
+        "githubUrl": "https://github.com/opentoolsorg/aicmo-skills/blob/main/skills/distribution/cold-outreach-personalization/SKILL.md"
+      }
+    },
+    {
+      "id": "founder-content-engine",
+      "name": "founder-content-engine",
+      "path": "skills/distribution/founder-content-engine",
+      "category": "distribution",
+      "description": "Turn founder work, customer evidence, product decisions, and lessons into a sustainable content operating system with pillars, artifact formats, cadence, repurposing, and measurement. Use when content depends on random inspiration instead of an evidence loop.",
+      "license": "MIT",
+      "outputs": [
+        "founder-content-system",
+        "content-pillar-map",
+        "repurposing-queue"
+      ],
+      "related": [
+        "icp-message-mining",
+        "reddit-distribution",
+        "proof-case-study-builder"
+      ],
+      "source": {
+        "repo": "opentoolsorg/aicmo-skills",
+        "path": "skills/distribution/founder-content-engine/SKILL.md",
+        "rawUrl": "https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/skills/distribution/founder-content-engine/SKILL.md",
+        "githubUrl": "https://github.com/opentoolsorg/aicmo-skills/blob/main/skills/distribution/founder-content-engine/SKILL.md"
+      }
+    },
+    {
+      "id": "reddit-distribution",
+      "name": "reddit-distribution",
+      "path": "skills/distribution/reddit-distribution",
+      "category": "distribution",
+      "description": "Build an evidence-led Reddit distribution plan with subreddit fit scoring, warm-up participation, post formats, comment strategy, conversion capture, and measurement. Use when Reddit is a real customer watering hole and the team must contribute without spamming.",
+      "license": "MIT",
+      "outputs": [
+        "reddit-distribution-map",
+        "warmup-participation-plan",
+        "post-comment-system"
+      ],
+      "related": [
+        "community-launch",
+        "icp-message-mining",
+        "founder-content-engine"
+      ],
+      "source": {
+        "repo": "opentoolsorg/aicmo-skills",
+        "path": "skills/distribution/reddit-distribution/SKILL.md",
+        "rawUrl": "https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/skills/distribution/reddit-distribution/SKILL.md",
+        "githubUrl": "https://github.com/opentoolsorg/aicmo-skills/blob/main/skills/distribution/reddit-distribution/SKILL.md"
+      }
+    },
+    {
+      "id": "seo-geo-citation-plan",
+      "name": "seo-geo-citation-plan",
+      "path": "skills/distribution/seo-geo-citation-plan",
+      "category": "distribution",
+      "description": "Design SEO and AI-search citation assets around comparison pages, alternatives, integration pages, use-case pages, proof, structured data, and evidence-backed answers. Use when buyers and AI assistants need citable pages rather than thin keyword content.",
+      "license": "MIT",
+      "outputs": [
+        "seo-geo-citation-map",
+        "comparison-page-plan",
+        "ai-answer-asset-briefs"
+      ],
+      "related": [
+        "icp-message-mining",
+        "positioning-sprint",
+        "proof-case-study-builder"
+      ],
+      "source": {
+        "repo": "opentoolsorg/aicmo-skills",
+        "path": "skills/distribution/seo-geo-citation-plan/SKILL.md",
+        "rawUrl": "https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/skills/distribution/seo-geo-citation-plan/SKILL.md",
+        "githubUrl": "https://github.com/opentoolsorg/aicmo-skills/blob/main/skills/distribution/seo-geo-citation-plan/SKILL.md"
+      }
+    },
     {
       "id": "aicmo-gtm-context",
       "name": "aicmo-gtm-context",
@@ -76,6 +247,78 @@
         "path": "skills/foundation/positioning-sprint/SKILL.md",
         "rawUrl": "https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/skills/foundation/positioning-sprint/SKILL.md",
         "githubUrl": "https://github.com/opentoolsorg/aicmo-skills/blob/main/skills/foundation/positioning-sprint/SKILL.md"
+      }
+    },
+    {
+      "id": "community-launch",
+      "name": "community-launch",
+      "path": "skills/launch/community-launch",
+      "category": "launch",
+      "description": "Plan a borrowed-audience launch across communities with fit scoring, norm mapping, warmup participation, native assets, conversion capture, and follow-up. Use when launching through Reddit, Slack, Discord, forums, newsletters, or niche communities without spamming them.",
+      "license": "MIT",
+      "outputs": [
+        "community-launch-map",
+        "participation-plan",
+        "native-launch-assets"
+      ],
+      "related": [
+        "reddit-distribution",
+        "product-hunt-launch",
+        "founder-content-engine"
+      ],
+      "source": {
+        "repo": "opentoolsorg/aicmo-skills",
+        "path": "skills/launch/community-launch/SKILL.md",
+        "rawUrl": "https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/skills/launch/community-launch/SKILL.md",
+        "githubUrl": "https://github.com/opentoolsorg/aicmo-skills/blob/main/skills/launch/community-launch/SKILL.md"
+      }
+    },
+    {
+      "id": "launch-email-sequence",
+      "name": "launch-email-sequence",
+      "path": "skills/launch/launch-email-sequence",
+      "category": "launch",
+      "description": "Design a five-email launch sequence with segmentation, one job per email, proof-led copy, timing, suppression rules, and a single conversion action. Use when launch emails feel generic or when a launch needs owned-audience conversion.",
+      "license": "MIT",
+      "outputs": [
+        "launch-email-sequence",
+        "email-asset-brief",
+        "followup-rules"
+      ],
+      "related": [
+        "product-hunt-launch",
+        "community-launch",
+        "proof-case-study-builder"
+      ],
+      "source": {
+        "repo": "opentoolsorg/aicmo-skills",
+        "path": "skills/launch/launch-email-sequence/SKILL.md",
+        "rawUrl": "https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/skills/launch/launch-email-sequence/SKILL.md",
+        "githubUrl": "https://github.com/opentoolsorg/aicmo-skills/blob/main/skills/launch/launch-email-sequence/SKILL.md"
+      }
+    },
+    {
+      "id": "product-hunt-launch",
+      "name": "product-hunt-launch",
+      "path": "skills/launch/product-hunt-launch",
+      "category": "launch",
+      "description": "Plan a Product Hunt launch as an operating runbook: goals, proof assets, supporter coordination, launch-day sequence, and post-launch conversion. Use when a maker or founder is preparing Product Hunt instead of improvising launch day.",
+      "license": "MIT",
+      "outputs": [
+        "launch-runbook",
+        "asset-checklist",
+        "launch-day-timeline"
+      ],
+      "related": [
+        "community-launch",
+        "launch-email-sequence",
+        "proof-case-study-builder"
+      ],
+      "source": {
+        "repo": "opentoolsorg/aicmo-skills",
+        "path": "skills/launch/product-hunt-launch/SKILL.md",
+        "rawUrl": "https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/skills/launch/product-hunt-launch/SKILL.md",
+        "githubUrl": "https://github.com/opentoolsorg/aicmo-skills/blob/main/skills/launch/product-hunt-launch/SKILL.md"
       }
     }
   ]
