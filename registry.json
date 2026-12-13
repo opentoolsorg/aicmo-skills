@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-13T18:52:09Z",
+  "skillCount": 3,
+  "categories": [
+    "foundation"
+  ],
+  "skills": [
+    {
+      "id": "aicmo-gtm-context",
+      "name": "aicmo-gtm-context",
+      "path": "skills/foundation/aicmo-gtm-context",
+      "category": "foundation",
+      "description": "Build a reusable GTM context pack from product, customer, market, proof, and channel evidence. Use before asking an agent to plan, write, launch, or automate marketing so every downstream artifact shares the same facts and constraints.",
+      "license": "MIT",
+      "outputs": [
+        "gtm-context-pack",
+        "evidence-inventory",
+        "marketing-constraints"
+      ],
+      "related": [
+        "positioning-sprint",
+        "icp-message-mining",
+        "founder-content-engine"
+      ],
+      "source": {
+        "repo": "opentoolsorg/aicmo-skills",
+        "path": "skills/foundation/aicmo-gtm-context/SKILL.md",
+        "rawUrl": "https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/skills/foundation/aicmo-gtm-context/SKILL.md",
+        "githubUrl": "https://github.com/opentoolsorg/aicmo-skills/blob/main/skills/foundation/aicmo-gtm-context/SKILL.md"
+      }
+    },
+    {
+      "id": "icp-message-mining",
+      "name": "icp-message-mining",
+      "path": "skills/foundation/icp-message-mining",
+      "category": "foundation",
+      "description": "Mine customer interviews, reviews, sales notes, support threads, and community posts for ICP language, pains, triggers, objections, and desired outcomes. Use before positioning, copywriting, outreach, SEO, or lifecycle work that must sound like the customer.",
+      "license": "MIT",
+      "outputs": [
+        "icp-language-map",
+        "evidence-table",
+        "message-opportunities"
+      ],
+      "related": [
+        "aicmo-gtm-context",
+        "positioning-sprint",
+        "cold-outreach-personalization"
+      ],
+      "source": {
+        "repo": "opentoolsorg/aicmo-skills",
+        "path": "skills/foundation/icp-message-mining/SKILL.md",
+        "rawUrl": "https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/skills/foundation/icp-message-mining/SKILL.md",
+        "githubUrl": "https://github.com/opentoolsorg/aicmo-skills/blob/main/skills/foundation/icp-message-mining/SKILL.md"
+      }
+    },
+    {
+      "id": "positioning-sprint",
+      "name": "positioning-sprint",
+      "path": "skills/foundation/positioning-sprint",
+      "category": "foundation",
+      "description": "Sharpen product positioning into category, enemy, promise, proof, audience, and message hierarchy. Use when copy is generic, a launch or landing page needs one coherent story, or agents need approved positioning before generating marketing.",
+      "license": "MIT",
+      "outputs": [
+        "positioning-brief",
+        "message-map",
+        "homepage-copy-inputs"
+      ],
+      "related": [
+        "aicmo-gtm-context",
+        "icp-message-mining",
+        "proof-case-study-builder"
+      ],
+      "source": {
+        "repo": "opentoolsorg/aicmo-skills",
+        "path": "skills/foundation/positioning-sprint/SKILL.md",
+        "rawUrl": "https://raw.githubusercontent.com/opentoolsorg/aicmo-skills/main/skills/foundation/positioning-sprint/SKILL.md",
+        "githubUrl": "https://github.com/opentoolsorg/aicmo-skills/blob/main/skills/foundation/positioning-sprint/SKILL.md"
+      }
+    }
+  ]
+}

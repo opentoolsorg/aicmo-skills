@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-13T18:52:09Z",
+  "algorithm": "sha256",
+  "files": [
+    {
+      "path": "skills/foundation/aicmo-gtm-context/SKILL.md",
+      "sha256": "e022b1c1d581eb8fc05e561264f5844fd94689c324d7157bc0d5f96302d9f097"
+    },
+    {
+      "path": "skills/foundation/icp-message-mining/SKILL.md",
+      "sha256": "fb283624bbee857fe8c0ef4c43e736a9cfddd76eb5e1f1607fd34693ce3afa7b"
+    },
+    {
+      "path": "skills/foundation/positioning-sprint/SKILL.md",
+      "sha256": "14df6976bf952a542f12b45a5c4f53e50343ee6a8229d9750428ac9dadce7254"
+    }
+  ]
+}

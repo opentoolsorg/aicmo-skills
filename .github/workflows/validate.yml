@@ -1,0 +1,21 @@
+name: validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  skills:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate skills
+        run: python3 scripts/check_skills.py
+      - name: Check generated catalogs
+        run: |
+          python3 scripts/generate_registry.py
+          git diff --exit-code registry.json taxonomy.csv skills.lock

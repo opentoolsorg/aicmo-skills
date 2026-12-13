@@ -1,0 +1,29 @@
+{
+  "name": "aicmo-skills",
+  "description": "Founder-led GTM, launch, distribution, and conversion skills for agents.",
+  "metadata": {
+    "pluginRoot": "./",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "aicmo-skills",
+      "source": ".",
+      "skills": [
+        "./skills/foundation/aicmo-gtm-context",
+        "./skills/foundation/positioning-sprint",
+        "./skills/foundation/icp-message-mining",
+        "./skills/launch/product-hunt-launch",
+        "./skills/launch/launch-email-sequence",
+        "./skills/launch/community-launch",
+        "./skills/distribution/reddit-distribution",
+        "./skills/distribution/founder-content-engine",
+        "./skills/distribution/seo-geo-citation-plan",
+        "./skills/distribution/cold-outreach-personalization",
+        "./skills/conversion/proof-case-study-builder",
+        "./skills/conversion/pricing-page-improvement",
+        "./skills/conversion/competitor-ad-teardown"
+      ]
+    }
+  ]
+}
